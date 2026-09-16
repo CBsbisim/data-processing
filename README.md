@@ -65,7 +65,7 @@ $m$表示市场情绪的变化程度，即当前市场情绪与前一个时间�
 
 ## 4）无咫云智能投顾平台
 
-[video(video-KMJXHq9w-1746929892890)(type-csdn)(url-https://live.csdn.net/v/embed/476978)(image-https://i-blog.csdnimg.cn/img_convert/f3df65abc7e628dc46874c9a2366049f.jpeg)(title-系统演示)]
+[video(video-KMJXHq9w-1746929892890)(type-csdn)(url-[https://live.csdn.net/v/embed/476978)(image-https://i-blog.csdnimg.cn/img_convert/f3df65abc7e628dc46874c9a2366049f.jpeg](https://live.csdn.net/v/476978?spm=1001.2014.3001.5501))(title-系统演示)]
 
 ![介绍页](https://i-blog.csdnimg.cn/direct/e3e29c8737c64a6bae0026bc85f74900.png#pic_center)
 ![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/2911da7db5c94e929cf36586690f2698.png)
